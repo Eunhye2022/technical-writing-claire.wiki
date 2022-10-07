@@ -12,3 +12,4 @@ Here is my documentation.
 
 
 ![This is sea.](https://github.com/Eunhye2022/technical-writing-claire/blob/main/%EC%BA%A1%EC%B2%981007.PNG)
+[claire_translator@naver.com](mailtoclaire_translator@naver.com)
